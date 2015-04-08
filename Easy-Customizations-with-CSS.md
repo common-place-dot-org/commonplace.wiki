@@ -8,9 +8,6 @@ Note: while fast & easy, styles in this section are less stable. They're not bac
 
 ## Theme CSS
 
-Within the theme folder, you'll see a file called style.css. You can add any css you like to this document, but don't alter or delete the commented section at the top. That's required for wordpress to identify and register the theme. 
+Within the theme folder, you'll see a file called style.css. You can add any css you like to this document, but don't alter or delete the commented section at the top. That's required for wordpress to identify and register the theme.
 
-To update this, you'll need access to this github repository. Changes are pushed straight from this repository to the site. 
-
-## Tips
-
+At the time of launch, you'll notice that this file is empty. The main styles for the site are distributed across a number of files, and then compiled using SASS. You can see more about how all that works in [[Advanced Customizations with SASS]]. 
