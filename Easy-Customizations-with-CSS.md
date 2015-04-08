@@ -4,7 +4,7 @@ This plugin is the absolute easiest & fastest way to make a change. It doesn't r
 
 Go to **Appearance** > **Custom CSS** to make changes. 
 
-Note: while fast & easy, styles in this section are less stable. They're not backed up in the same way the theme styles are. It's best used to emergency patches, or for trying things out. Eventually, you'll want to add these styles to the main Theme CSS. 
+Note: while fast & easy, styles in this section are **less stable** than changes made in the actual **Theme CSS**. The styles entered into this plugin don't get archived the same way, and one day the Simple Custom CSS plugin may no longer be supported, so don;t rely on it too heavily. It's best used to emergency patches, or for trying things out. Eventually, you'll want to add these styles to the main Theme CSS. 
 
 ## Theme CSS
 
