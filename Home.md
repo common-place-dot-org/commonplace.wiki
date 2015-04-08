@@ -2,7 +2,7 @@ Welcome to the commonplace wiki!
 
 This document outlines the functionality of the theme for the commonplace team, as well as any future developers. 
 
-#### Page Types
+#### Page Guides
 * [[Current Issue (Home)]]
 * [[Article]]
 * [[Column Index]]
@@ -12,6 +12,16 @@ This document outlines the functionality of the theme for the commonplace team, 
 * [[Wide Page]]
 * [[Subscribe]]
 * [[Projects]]
+
+#### Editing Articles
+
+* [[Content Editor]]
+
+#### Publishing
+
+* [[Publisher]]
+* [[Creating New Issues]]
+* [[Publishing Issues]]
 
 #### Designer Notes
 
