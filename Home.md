@@ -29,11 +29,12 @@ This document outlines the functionality of the theme for the commonplace team, 
 * [[Advanced Customizations with SASS]]
 * [[Branding & Logos]]
 
-#### Custom Development
+#### Developer Notes
 
 * [[Custom Post Types]]
 * [[Custom Taxonomies]]
 * [[Current Issue & the Database]]
+* [[Frameworks]]
 
 
 #### Plugins
