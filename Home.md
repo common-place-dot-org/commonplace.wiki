@@ -2,7 +2,7 @@ Welcome to the commonplace wiki!
 
 This document outlines the functionality of the theme for the commonplace team, as well as any future developers. 
 
-## Page Guides
+### Page Guides
 * [[Current Issue]]
 * [[Article]]
 * [[Column Index]]
@@ -13,12 +13,12 @@ This document outlines the functionality of the theme for the commonplace team, 
 * [[Subscribe]]
 * [[Projects]]
 
-## Designer Notes
+### Designer Notes
 
 * [[Easy CSS Only Customizations]]
 * [[Branding & Logos]]
 
-## Developer Notes
+### Developer Notes
 
 * [[Custom Post Types]]
 * [[Custom Taxonomies]]
