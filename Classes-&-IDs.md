@@ -2,7 +2,7 @@ This theme was developed with the idea that over time, there would definitely be
 
 ### Body 
 
-The `<body>` tag of each page has a number of classes. 
+The `<body>` tag of each page has a number of classes added by the wordpress body_class() function. It will include classes for page template
 
 ### Current Issue
 
