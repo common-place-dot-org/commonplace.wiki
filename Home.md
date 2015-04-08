@@ -13,3 +13,16 @@ This document outlines the functionality of the theme for the commonplace team, 
 * [[Subscribe]]
 * [[Projects]]
 
+## Designer Notes
+
+* [[Easy CSS Only Customizations]]
+* [[Branding & Logos]]
+
+## Developer Notes
+
+* [[Custom Post Types]]
+* [[Custom Taxonomies]]
+* [[Required Plugins]]
+* [[Current Issue & the Database]]
+* [[Archives for Developers]]
+* [[Search for Developers]] 
