@@ -15,14 +15,19 @@ This document outlines the functionality of the theme for the commonplace team, 
 
 #### Designer Notes
 
-* [[Easy CSS Only Customizations]]
+* [[Easy Customizations with CSS]]
+* [[Advanced Customizations with SASS]]
 * [[Branding & Logos]]
 
-#### Developer Notes
+#### Custom Development
 
 * [[Custom Post Types]]
 * [[Custom Taxonomies]]
-* [[Required Plugins]]
 * [[Current Issue & the Database]]
-* [[Archives for Developers]]
-* [[Search for Developers]] 
+
+
+#### Plugins
+
+* [[Advanced Custom Fields]]
+* [[Beautiful Taxonomy]]
+* [[Search???]]
