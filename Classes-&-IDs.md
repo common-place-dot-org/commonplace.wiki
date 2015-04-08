@@ -2,7 +2,7 @@ This theme was developed with the idea that over time, there would definitely be
 
 ### Body 
 
-The <body> tag of each page has a number of classes. 
+The `<body>` tag of each page has a number of classes. 
 
 ### Current Issue
 
