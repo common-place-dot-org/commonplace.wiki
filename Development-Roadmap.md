@@ -14,3 +14,4 @@ It is highly likely that flaws in the code and/or design will make themselves ap
 * Artwork for projects
 * Maybe new icons... the icons designed are beautiful, but the details are lost at such small sizes. 
 * Big featured images for the current issue. This was planned, but not implemented before handoff. Still possible to do for someone with a bit of CSS skill, but not user-friendly right now.  
+* Suggested reading at the end of articles. This can be as simple as showing other articles with the same tags, or could be as complex as you want to make it. Planned for, but not delivered with initial version. 
