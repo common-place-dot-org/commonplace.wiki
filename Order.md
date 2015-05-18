@@ -4,9 +4,9 @@ The default number is 0, and increasing this number will push an article further
 
 Articles are displayed alphabetically by order number. So first all the zeros are displayed alphabetically, then all the ones are displayed alphabetically, and so on. 
 
-`ArticleA [order=0]
-ArticleB [order=0]
-ArticleC [order=0]
+1. ArticleA [order=0]
+2. ArticleB [order=0]
+3. ArticleC [order=0]
 
 ArticleB [order=0]
 ArticleC [order=0]
