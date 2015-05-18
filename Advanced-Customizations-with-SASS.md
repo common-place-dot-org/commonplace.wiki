@@ -18,3 +18,4 @@ It'll also be much easier to keep track of changes over time.
 
 ## Commonplace SASS
 
+Our SASS is pretty straightforward, there are interesting things happening in the _article.scss file, all of that is to accommodate some controlled layout changes of the articles. 
