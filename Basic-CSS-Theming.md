@@ -1,0 +1,3 @@
+If Sass is too much for you, you'll notice that I left a place for you to run wild overwriting everything we've done. 
+
+The main style.css file in this theme is empty for just this purpose. The Custom CSS plugin is great, but it's limiting, and the changes there could be wiped out by moving to a new server. Adding those same styles to the main theme stylesheet will ensure they stick around forever, and by keeping it all separate, you can know for certain that your changes can't 'break' anything from the original. 
