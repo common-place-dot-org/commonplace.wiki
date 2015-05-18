@@ -1,0 +1,1 @@
+The Projects Page template displays the "Projects" as defined in the wordpress system. See [[Projects]] for creating and editing projects. 
