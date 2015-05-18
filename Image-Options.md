@@ -17,12 +17,17 @@ Images with captions is the most common type of image. When editing an article, 
 | Align right  | 488  | Right  |
 | Align none  | 488  | Right  |
 
-At the time of this writing, advanced layout options are restricted to images with captions only. 
+At the time of this writing, these advanced layout options are restricted to images with captions only. 
 
 ###Image without Captions
 
+Images without captions can also be styles with Align Left, Align right, and align center, but will be positioned to the left, right and center of the main left column. 
 
 ### Image Galleries
+
+Image galleries are a great way to add a horizontal row of equally-sized images, with or without captions. 
+
+Galleries are created when by using the Add Media button, and following the prompts of the "Create Gallery" option. More: [https://codex.wordpress.org/The_WordPress_Gallery](https://codex.wordpress.org/The_WordPress_Gallery)
 
 
 ###About Featured Images
