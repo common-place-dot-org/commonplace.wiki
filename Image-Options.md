@@ -4,7 +4,7 @@
 
 ###Image Sizes
 
-Recommended width for images is 488px
+Recommended width for images is 488px. If you want to do a very large image that spans both columns, make it 1040 px wide. 
 
 ###Formatting Images with Captions
 
