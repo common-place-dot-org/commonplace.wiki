@@ -29,6 +29,8 @@ Image galleries are a great way to add a horizontal row of equally-sized images,
 
 Galleries are created when by using the Add Media button, and following the prompts of the "Create Gallery" option. More: [https://codex.wordpress.org/The_WordPress_Gallery](https://codex.wordpress.org/The_WordPress_Gallery)
 
+Be sure to check how many images you'd like per row of your gallery. The theme will then create the necessary bootstrap HTML for the images grid. It'a all automatic, and pretty neat. 
+
 
 ###About Featured Images
 
