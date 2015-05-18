@@ -10,12 +10,12 @@ Recommended width for images is 488px
 
 Images with captions is the most common type of image. When editing an article, click on an image that has been added. You will see a series of icons representing Align left, aligen center, align right, align none, edit, and delete. 
 
-|   | Recommended Width  | Column  |
+|   | Max Width  | Column  |
 |---|---|---|
-| Align left  | 488px | Left  |
-| Align center  |   |   |
-| Align right  |   |   |
-| Align none  |   |   |
+| Align left  | 488 | Left  |
+| Align center  |  1040 | Spans Both  |
+| Align right  | 488  | Right  |
+| Align none  | 488  | Right  |
 
 At the time of this writing, advanced layout options are restricted to images with captions only. 
 
