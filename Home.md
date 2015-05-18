@@ -8,7 +8,7 @@ This document outlines the functionality of the theme for the commonplace team, 
 * [[Column Index]]
 * [[Archive]]
 * [[Default Page]]
-* [[Wide Page]]
+* [[Blank Page]]
 * [[Subscribe]]
 * [[Projects]]
 
