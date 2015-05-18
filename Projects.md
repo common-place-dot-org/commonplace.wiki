@@ -16,6 +16,10 @@ Projects are basically just links that have been formatted to a nice grid. Where
 
 ###Status
 
+* Active = BIG picture in the projects page. 
+* Archived = Small picture in the projects page. 
+
 
 ###Excerpt
 
+This is the text that appears with the image on the projects page. 
