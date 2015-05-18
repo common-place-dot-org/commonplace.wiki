@@ -1,0 +1,1 @@
+The Chicago Citation at the bottom of every article is automatically generated through a simple script, and the data from the [[Author]] info entered into each [[Article]]. 
