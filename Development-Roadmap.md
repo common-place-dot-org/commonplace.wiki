@@ -2,7 +2,7 @@
 
 We've done a ton of work getting this theme ready for Common-place, but as always, there's more that could be done if future generations of students are to work on this. This is our list of things to look out for, future developers of this site... 
 
-##Handoff: May 19, 2015
+##Testing as of Handoff, May 19, 2015
 
 As of this moment, the site has not been migrated into the new theme. This means that the *testing* done thus far has been pretty limited. 
 
