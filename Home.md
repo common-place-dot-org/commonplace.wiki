@@ -26,6 +26,7 @@ This document outlines the functionality of the theme for the commonplace team, 
 #### Designer Notes
 
 * [[Easy Customizations with CSS]]
+* [[Basic CSS Theming]]
 * [[Advanced Customizations with SASS]]
 * [[Classes & IDs]]
 
