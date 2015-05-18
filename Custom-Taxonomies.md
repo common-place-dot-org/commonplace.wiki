@@ -1,4 +1,4 @@
-[[Articles]] have three custom taxonomies
+Each [[Article]] has three custom taxonomies
 
 * [[Columns]]
 * [[Topics]]
