@@ -37,10 +37,3 @@ This document outlines the functionality of the theme for the commonplace team, 
 * [[Current Issue & the Database]]
 * [[Frameworks]]
 * [[Required Plugins]]
-
-
-#### Plugins
-
-* [[Advanced Custom Fields]]
-* [[Beautiful Taxonomy]]
-* [[Search???]]
