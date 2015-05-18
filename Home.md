@@ -20,7 +20,7 @@ This document outlines the functionality of the theme for the commonplace team, 
 #### Publishing
 
 * [[Publisher]]
-* [[Creating New Issues]]
+* [[Issues]]
 * [[Publishing Issues]]
 
 #### Designer Notes
