@@ -1,0 +1,1 @@
+Besides articles, there are a number of other pages that make up the site, linked through the footer navbar. Editing pages uses the same interface as editing articles, without any of the additional image or block quote styles, and in a basic single column format. 
