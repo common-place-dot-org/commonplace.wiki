@@ -4,5 +4,4 @@ Items unique to the Common-place theme:
 
 * [[Image Options]]
 * [[Blockquote Options]]
-* [[Horizontal Rules]]
 * [[Featured Image]]
