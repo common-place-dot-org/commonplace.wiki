@@ -14,6 +14,7 @@ This document outlines the functionality of the theme for the commonplace team, 
 
 #### Editing Articles
 
+* [[Article]]
 * [[Content Editor]]
 
 #### Publishing
