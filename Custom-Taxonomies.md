@@ -1,5 +1,5 @@
 [[Articles]] have three custom taxonomies
 
-* [[Column]]
-* [[Topic]]
+* [[Columns]]
+* [[Topics]]
 * [[Issue]]
