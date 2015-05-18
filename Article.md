@@ -19,3 +19,4 @@ Items unique to the Common-place theme:
 * [[Image Options]]
 * [[Blockquote Options]]
 * [[Featured Image]]
+* [[Chicago Citation]]
