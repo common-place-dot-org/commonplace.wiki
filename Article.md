@@ -2,4 +2,4 @@
 * [[Blockquote Options]]
 * [[Horizontal Rules]]
 * [[Multimedia Options]]
-* [[Article Featured Image]]
+* [[Featured Image]]
