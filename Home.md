@@ -7,7 +7,6 @@ This document outlines the functionality of the theme for the commonplace team, 
 * [[Article]]
 * [[Column Index]]
 * [[Archive]]
-* [[Preview Issue]]
 * [[Default Page]]
 * [[Wide Page]]
 * [[Subscribe]]
