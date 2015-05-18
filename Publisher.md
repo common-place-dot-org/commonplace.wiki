@@ -1,0 +1,3 @@
+The publisher is a unique user role that we created for this theme to tightly control the publication of new articles. The Publisher is the only account (besides the Site Admin) with the power to publish articles. This is also the only power they have. They cannot create new articles, edit articles, etc. 
+
+The intention behind this user role was to make "publishing" a very deliberate act, in which an editor would have to logout of their normal profile, and relogin as this other unique account. Be removing all other permissions, it ensures that an editor doesn't choose to stay logged in as the Publisher permanently. 
