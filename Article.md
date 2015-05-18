@@ -9,7 +9,7 @@ Articles are a custom post type in the Common-place theme.
 * [[Author]]
 * [[Excerpt]]
 
-###Editing Articles
+###Formatting Articles
 The basics of Wordpress: [https://codex.wordpress.org/Writing_Posts](https://codex.wordpress.org/Writing_Posts)
 
 Items unique to the Common-place theme:
