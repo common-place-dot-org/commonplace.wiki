@@ -2,7 +2,7 @@ All articles have the option for a "Featured Image". When editing an article, th
 
 The image you select here will appear on the [[Current Issue]] screen, and only on that screen.
 
-#Formatting Featured Images
+###Formatting Featured Images
 
 It is * very important* for featured images to be formatted correctly. The system will not do this for you. Make sure to use the guide below when preparing and selection images. You will need to use a graphics program like Adobe Photoshop to prepare these images. 
 
