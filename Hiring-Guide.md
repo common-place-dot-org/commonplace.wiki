@@ -1,4 +1,4 @@
-# Graphic Designer / Illustrator
+## Graphic Designer / Illustrator
 
 Someone who specializes in digital art. They should know how to use the Adobe Photoshop or Adobe Illustrator programs well. 
 
@@ -12,7 +12,7 @@ What you'll need them for:
 ------------------------------
 
 
-# Front-end Developer
+## Front-end Developer
 
 Someone who's good at coding the design of webpages. They'll need to know HTML and CSS pretty well. 
 
@@ -28,7 +28,7 @@ When you hire these folks, point them to the github wiki, those notes should hel
 
 ------------------------------
 
-# PHP Developer
+## PHP Developer
 
 This is the person you'll need when you want to:
 
