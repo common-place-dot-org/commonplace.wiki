@@ -8,7 +8,7 @@ The page does assume that there will never be more than one roundtable per issue
 
 It it not possible to place items in the top section other than articles marked as 'Feature'. 
 
-###Promotional Bar
+###Promotional Bar (i.e., Home Page Footer)
 
 Under the articles, there is an editable section of 3 content blocks. You can edit these by going under Appearance > Widgets, and editing the Footer sidebar. 
 
